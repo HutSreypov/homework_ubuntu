@@ -1,0 +1,58 @@
+        :root {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            color: #1f2a44;
+            background-color: #f5f7fb;
+        }
+
+        body {
+            margin: 0;
+            display: flex;
+            min-height: 100vh;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 20px 50px rgba(31, 42, 68, 0.1);
+            padding: 2.5rem;
+            max-width: 480px;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 0;
+            font-size: 2.25rem;
+        }
+
+        p {
+            line-height: 1.6;
+            color: #516080;
+        }
+
+        .cta {
+            margin-top: 1.5rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.75rem 1.75rem;
+            border-radius: 999px;
+            border: none;
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+            color: #fff;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .cta:hover {
+            opacity: 0.9;
+        }
+
+        footer {
+            margin-top: 2rem;
+            font-size: 0.85rem;
+            color: #8a94b3;
+        }
